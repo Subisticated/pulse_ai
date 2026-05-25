@@ -62,7 +62,7 @@ export function sleep(ms: number): Promise<void> {
 }
 
 export const BACKEND_URL =
-  process.env.NEXT_PUBLIC_BACKEND_URL ?? "http://localhost:8080";
+  process.env.NEXT_PUBLIC_BACKEND_URL ?? "https://pulse-backend-production-817f.up.railway.app";
 
 export const WS_URL =
-  process.env.NEXT_PUBLIC_WS_URL ?? "ws://localhost:8080/ws";
+  process.env.NEXT_PUBLIC_WS_URL ?? "wss://pulse-backend-production-817f.up.railway.app/ws";
